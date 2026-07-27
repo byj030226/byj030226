@@ -50,6 +50,26 @@ Each repository follows a consistent structure:
 
 ---
 
+## ⭐ Core Expertise
+
+📈 Marketing Analytics
+• Customer Segmentation
+• Campaign Performance Analysis
+• Lead Scoring
+
+📱 Product Analytics
+• A/B Testing
+• Funnel Analysis
+• Cohort Analysis
+• Conversion Analytics
+
+🤖 AI-Enabled Analytics
+• LLM-powered Text Analysis
+• Customer Sentiment Analysis
+• Structured Information Extraction
+
+---
+
 ## 🛠️ Technical Skills
 
 **💻 Programming Languages**
@@ -78,11 +98,17 @@ Each repository follows a consistent structure:
 - Jupyter Notebook
 - VS Code
 
+**🚀 AI Tools**
+- OpenAI API
+- Prompt Engineering
+- Claude
+- Cursor
+
 ---
 
 ## 🤝 Connect
 
-📧 Email: byj030226@gmail.com
+📧 Email: byj030226@gmail.com  
 💼 LinkedIn: linkedin.com/in/irene-yijun-bian
 
 
