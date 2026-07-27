@@ -1,16 +1,88 @@
-## Hi there 👋
+# Hi, I'm Yijun (Irene) Bian 👋
 
-<!--
-**byj030226/byj030226** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 M.S. in Quantitative Economics @ UCLA
 
-Here are some ideas to get you started:
+I'm passionate about transforming data into actionable business decisions through analytics, machine learning, and experimentation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My portfolio focuses on solving real-world business problems through analytics, with projects in marketing analytics, product analytics, and customer insights. I use SQL, Python, machine learning, and statistical methods to generate actionable recommendations from data.
+
+---
+
+## 🙋‍♀️ About Me
+
+I believe data is most valuable when it drives better business decisions.
+
+Rather than organizing my work by programming languages or tools, this portfolio is organized around the business problems analytics helps solve. Each project begins with a real business question, applies a structured analytical approach, and concludes with data-driven recommendations that support decision-making.
+
+Across these projects, I've worked on customer segmentation, marketing campaign optimization, A/B testing, conversion funnel analysis, customer retention, predictive modeling, and natural language processing using real-world datasets.
+
+---
+
+## 🗂️ Portfolio Overview
+
+This portfolio demonstrates how analytics supports decision-making throughout the customer lifecycle.
+
+```
+📈 Marketing Analytics
+│
+├── Customer Segmentation
+├── Lead Scoring
+└── Email Campaign Optimization
+            ↓
+📱 Product Analytics
+│
+├── Landing Page A/B Testing
+├── Checkout Funnel Analysis
+├── Customer Cohort Analysis
+└── Conversion Prediction
+            ↓
+🧠 Customer Insights
+│
+└── Customer Review NLP Analysis
+```
+
+Each repository follows a consistent structure:
+- 🎯 Business Problem
+- 🗃️ Dataset Overview
+- 🔍 Analytical Approach
+- 💡 Key Insights
+- ✅ Business Recommendations
+
+---
+
+## 🛠️ Technical Skills
+
+**💻 Programming Languages**
+- Python
+- SQL
+- R
+
+**📊 Analytics & Machine Learning**
+- Pandas
+- NumPy
+- Scikit-learn
+- Statsmodels
+
+**📈 Data Visualization**
+- Tableau
+- Looker Studio
+- Matplotlib
+
+**🗄️ Databases**
+- MySQL
+- DuckDB
+
+**🧰 Tools**
+- Git
+- GitHub
+- Jupyter Notebook
+- VS Code
+
+---
+
+## 🤝 Connect
+
+📧 Email: byj030226@gmail.com
+💼 LinkedIn: linkedin.com/in/irene-yijun-bian
+
+
